@@ -71,7 +71,7 @@
                 <p class="text-slate-300 font-medium mb-2">Laporan Progress Departemen Preparatory PKW</p>
                 <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-white/10 border border-white/10 text-xs text-slate-200 font-medium shadow-sm backdrop-blur-sm">
                     <svg class="w-3.5 h-3.5 opacity-80" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
-                    Terakhir diperbarui: 19 Desember 2026 (Data OEE terakhir : 18 Desember 2026)
+                    Terakhir diperbarui: 26 Desember 2026 (Data OEE terakhir : 25 Desember 2026)
                 </div>
             </div>
             
@@ -305,7 +305,7 @@
             { tahun: 2026, bulan: 'SEPTEMBER', mtbf: 1221.70, mttr: 0.17, prod: 1025370 },
             { tahun: 2026, bulan: 'OKTOBER', mtbf: 576.67, mttr: 0.44, prod: 971957 },
             { tahun: 2026, bulan: 'NOVEMBER', mtbf: 546.90, mttr: 0.35, prod: 871289 },
-            { tahun: 2026, bulan: 'DESEMBER', mtbf: 246.62, mttr: 0.89, prod: 525011 },
+            { tahun: 2026, bulan: 'DESEMBER', mtbf: 330.46, mttr: 0.89, prod: 726441 },
         ];
 
         // DATA DEPARTEMEN (ALL MESIN)
@@ -350,7 +350,7 @@
             { tahun: 2026, bulan: 'SEPTEMBER', a: 80.81, p: 93.90, q: 96.02, oee: 72.86 },
             { tahun: 2026, bulan: 'OKTOBER', a: 78.97, p: 95.87, q: 96.29, oee: 72.90 },
             { tahun: 2026, bulan: 'NOVEMBER', a: 80.22, p: 94.83 , q: 96.27, oee: 73.24 },
-            { tahun: 2026, bulan: 'DESEMBER', a: 79.60, p: 95.14, q: 96.27, oee: 72.91 },
+            { tahun: 2026, bulan: 'DESEMBER', a: 79.36, p: 95.62, q: 96.24, oee: 73.01 },
         ];
 
         const MACHINE_DATA = [
@@ -379,7 +379,7 @@
             { tahun: 2026, bulan: 'SEPTEMBER', mc: 'IZUMI 1', a: 80.29, p: 93.99, q: 96.03, oee: 72.48 },
             { tahun: 2026, bulan: 'OKTOBER', mc: 'IZUMI 1', a: 78.12, p: 95.87, q: 96.29, oee: 72.11 },
             { tahun: 2026, bulan: 'NOVEMBER', mc: 'IZUMI 1', a: 82.48, p: 93.45, q: 96.27, oee: 74.20 },
-            { tahun: 2026, bulan: 'DESEMBER', mc: 'IZUMI 1', a: 82.71, p: 93.06, q: 96.28, oee: 74.11 },
+            { tahun: 2026, bulan: 'DESEMBER', mc: 'IZUMI 1', a: 81.63, p: 93.99, q: 96.24, oee: 73.83 },
 
             { tahun: 2026, bulan: 'JANUARI', mc: 'IZUMI 2', a: 79.34, p: 94.38, q: 95.43, oee: 71.46 },
             { tahun: 2026, bulan: 'FEBRUARI', mc: 'IZUMI 2', a: 79.95, p: 94.54, q: 95.92, oee: 72.51 },
@@ -392,7 +392,7 @@
             { tahun: 2026, bulan: 'SEPTEMBER', mc: 'IZUMI 2', a: 79.31, p: 94.98, q: 96.02, oee: 72.33 },
             { tahun: 2026, bulan: 'OKTOBER', mc: 'IZUMI 2', a: 78.71, p: 96.58, q: 96.30, oee: 73.20 },
             { tahun: 2026, bulan: 'NOVEMBER', mc: 'IZUMI 2', a: 77.29, p: 96.48, q: 96.28, oee: 71.80 },
-            { tahun: 2026, bulan: 'DESEMBER', mc: 'IZUMI 2', a: 76.11, p: 97.40, q: 96.28, oee: 71.37 },
+            { tahun: 2026, bulan: 'DESEMBER', mc: 'IZUMI 2', a: 76.77, p: 97.46, q: 96.25, oee: 72.02 },
 
             // --- DATA 2025 ---
             { tahun: 2025, bulan: 'AGUSTUS', mc: 'AG800A', a: 77.50, p: 91.04, q: 93.68, oee: 66.09 },
@@ -514,17 +514,17 @@
         ];
 
         const PARETO_DATA_2026 = [
-            { penyebab: 'Kress Skier', menit: 54624, persen: 34.98 },
-            { penyebab: 'Ganti Corak', menit: 42655, persen: 27.31 },
-            { penyebab: 'Putus Benang', menit: 29724, persen: 19.03 },
-            { penyebab: 'Doffing Benang', menit: 20992, persen: 13.44 },
-            { penyebab: 'Cucuk Skier', menit: 2247, persen: 1.44 },
-            { penyebab: 'Mecah Benang', menit: 966, persen: 0.62 },
-            { penyebab: 'Tunggu Beam Kosong', menit: 883, persen: 0.57 },
-            { penyebab: 'Creeling Ulang', menit: 793, persen: 0.51 },
-            { penyebab: 'Breakdown Mechanical', menit: 686, persen: 0.44 },
-            { penyebab: 'Adjust Skala', menit: 645, persen: 0.41 },
-            { penyebab: 'Cucuk Ulang', menit: 426, persen: 0.27 },
+            { penyebab: 'Kress Skier', menit: 56106, persen: 35.20 },
+            { penyebab: 'Ganti Corak', menit: 43560, persen: 27.33 },
+            { penyebab: 'Putus Benang', menit: 29953, persen: 18.79 },
+            { penyebab: 'Doffing Benang', menit: 21533, persen: 13.51 },
+            { penyebab: 'Cucuk Skier', menit: 2279, persen: 1.43 },
+            { penyebab: 'Mecah Benang', menit: 966, persen: 0.61 },
+            { penyebab: 'Tunggu Beam Kosong', menit: 883, persen: 0.55 },
+            { penyebab: 'Creeling Ulang', menit: 793, persen: 0.50 },
+            { penyebab: 'Breakdown Mechanical', menit: 686, persen: 0.43 },
+            { penyebab: 'Adjust Skala', menit: 655, persen: 0.41 },
+            { penyebab: 'Cucuk Ulang', menit: 452, persen: 0.28 },
             { penyebab: 'Ganti Cucukan', menit: 381, persen: 0.24 },
             { penyebab: 'Tarik Benang', menit: 335, persen: 0.21 },
             { penyebab: 'Tambah Helai', menit: 312, persen: 0.20 },
@@ -641,23 +641,23 @@
 
         const PARETO_MACHINE_2026 = {
             'IZUMI 1': [
-                { penyebab: 'Kress Skier', menit: 22756 }, { penyebab: 'Putus Benang', menit: 16583 },
-                { penyebab: 'Ganti Corak', menit: 15614 }, { penyebab: 'Doffing Benang', menit: 9172 },
-                { penyebab: 'Cucuk Skier', menit: 753 }, { penyebab: 'Mecah Benang', menit: 593 },
-                { penyebab: 'Tunggu Beam Kosong', menit: 497 },{ penyebab: 'Adjust Skala', menit: 446 }, 
+                { penyebab: 'Kress Skier', menit: 23532 }, { penyebab: 'Putus Benang', menit: 16699 },
+                { penyebab: 'Ganti Corak', menit: 15936 }, { penyebab: 'Doffing Benang', menit: 9498 },
+                { penyebab: 'Cucuk Skier', menit: 785 }, { penyebab: 'Mecah Benang', menit: 593 },
+                { penyebab: 'Tunggu Beam Kosong', menit: 497 },{ penyebab: 'Adjust Skala', menit: 456 }, 
                 { penyebab: 'Creeling Ulang', menit: 351 },{ penyebab: 'Cucuk Ulang', menit: 279 },  
                 { penyebab: 'Breakdown Mechanical', menit: 272 },{ penyebab: 'Ganti Cucukan', menit: 267 }, 
                 { penyebab: 'Tambah Helai', menit: 167 },{ penyebab: 'Breakdown Electrical', menit: 144 }, 
                 { penyebab: 'Cleaning', menit: 77 }, { penyebab: 'Tarik Benang', menit: 20 }
             ],
             'IZUMI 2': [
-                { penyebab: 'Kress Skier', menit: 26444 },{ penyebab: 'Ganti Corak', menit: 26027 }, 
-                { penyebab: 'Putus Benang', menit: 11230 }, { penyebab: 'Doffing Benang', menit: 9126 },
-                { penyebab: 'Cucuk Skier', menit: 879 }, { penyebab: 'Tunggu Beam Kosong', menit: 386 },
+                { penyebab: 'Kress Skier', menit: 27150 },{ penyebab: 'Ganti Corak', menit: 26610 }, 
+                { penyebab: 'Putus Benang', menit: 11230 }, { penyebab: 'Doffing Benang', menit: 9341 },
+                { penyebab: 'Cucuk Skier', menit: 879 }, { penyebab: 'Tunggu Beam Kosong', menit: 386  },
                 { penyebab: 'Creeling Ulang', menit: 247 },{ penyebab: 'Breakdown Mechanical', menit: 212 }, 
                 { penyebab: 'Adjust Skala', menit: 189 },{ penyebab: 'Mecah Benang', menit: 120 }, 
-                { penyebab: 'Breakdown Electrical', menit: 99 },{ penyebab: 'Tunggu Ikt', menit: 70 }, 
-                { penyebab: 'Tambah Helai', menit: 65 },{ penyebab: 'Cucuk Ulang', menit: 47 }, 
+                { penyebab: 'Breakdown Electrical', menit: 99 }, { penyebab: 'Cucuk Ulang', menit: 73 }, 
+                { penyebab: 'Tunggu Ikt', menit: 70 },{ penyebab: 'Tambah Helai', menit: 65 }, 
                 { penyebab: 'Ganti Cucukan', menit: 42 }, { penyebab: 'Cleaning', menit: 40 },
                 { penyebab: 'Tarik Benang', menit: 30 }, { penyebab: 'Setting Stop Motion', menit: 21 },
             ],
